@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import PortfolioCharts from './PortfolioCharts'
 
 interface Holding {
   symbol: string
@@ -112,6 +113,9 @@ export default function PortfolioPanel({ data, loading }: { data: PortfolioData 
           <p className="text-sm text-gray-300 leading-relaxed">{data.ai_insight}</p>
         </div>
       )}
+
+      {/* Charts */}
+      <PortfolioCharts data={data} loading={loading} />
 
       {/* Holdings table */}
       <div className="bg-gray-900 rounded-xl border border-gray-800 overflow-hidden">
