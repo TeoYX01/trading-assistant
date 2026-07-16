@@ -9,15 +9,15 @@ MOCK_PORTFOLIO = {
     "cash": 8200.00,
     "holdings": [
         {"symbol": "AAPL.US", "name": "Apple Inc.", "qty": 20, "avg_cost": 172.50,
-         "current_price": 189.30, "market_value": 3786.00, "unrealized_pnl": 336.00, "pnl_pct": 9.74},
+         "current_price": 189.30, "market_value": 3786.00, "unrealized_pnl": 336.00, "pnl_pct": 9.74, "currency": "USD"},
         {"symbol": "NVDA.US", "name": "NVIDIA Corp.", "qty": 10, "avg_cost": 420.00,
-         "current_price": 875.40, "market_value": 8754.00, "unrealized_pnl": 4554.00, "pnl_pct": 108.43},
+         "current_price": 875.40, "market_value": 8754.00, "unrealized_pnl": 4554.00, "pnl_pct": 108.43, "currency": "USD"},
         {"symbol": "TSLA.US", "name": "Tesla Inc.", "qty": 15, "avg_cost": 240.00,
-         "current_price": 178.20, "market_value": 2673.00, "unrealized_pnl": -927.00, "pnl_pct": -25.75},
+         "current_price": 178.20, "market_value": 2673.00, "unrealized_pnl": -927.00, "pnl_pct": -25.75, "currency": "USD"},
         {"symbol": "MSFT.US", "name": "Microsoft Corp.", "qty": 12, "avg_cost": 310.00,
-         "current_price": 415.60, "market_value": 4987.20, "unrealized_pnl": 1267.20, "pnl_pct": 34.07},
+         "current_price": 415.60, "market_value": 4987.20, "unrealized_pnl": 1267.20, "pnl_pct": 34.07, "currency": "USD"},
         {"symbol": "GOOGL.US", "name": "Alphabet Inc.", "qty": 8, "avg_cost": 135.00,
-         "current_price": 172.80, "market_value": 1382.40, "unrealized_pnl": 302.40, "pnl_pct": 28.00},
+         "current_price": 172.80, "market_value": 1382.40, "unrealized_pnl": 302.40, "pnl_pct": 28.00, "currency": "USD"},
     ],
 }
 

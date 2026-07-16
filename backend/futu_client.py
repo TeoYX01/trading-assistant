@@ -84,6 +84,8 @@ class FutuClient:
                     pnl = self._safe_float(row.get("unrealized_pl", row.get("pl_val")))
                     mkt_val = self._safe_float(row.get("market_val", current * qty))
                     pnl_pct = (pnl / (cost * qty) * 100) if cost and qty else 0.0
+                    mkt_prefix = row["code"].split(".")[0]
+                    currency = {"US": "USD", "HK": "HKD", "SG": "SGD"}.get(mkt_prefix, "USD")
                     holdings.append({
                         "symbol": row["code"],
                         "name": row.get("stock_name", row["code"]),
@@ -93,6 +95,7 @@ class FutuClient:
                         "market_value": mkt_val,
                         "unrealized_pnl": pnl,
                         "pnl_pct": pnl_pct,
+                        "currency": currency,
                     })
             row0 = data.iloc[0]
             total = self._safe_float(row0.get("total_assets"))
